@@ -2,6 +2,7 @@ import React from "react";
 import SectionTitle from "./SectionTitle";
 import { personalInfo } from "../data/portfolioData";
 import { motion } from "framer-motion";
+import { FaEnvelope, FaInstagram, FaLinkedin } from "react-icons/fa";
 
 const Contact = () => {
   return (
@@ -29,12 +30,37 @@ const Contact = () => {
           best to get back to you!
         </p>
 
-        <a
-          href={`mailto:${personalInfo.email}`}
-          className="inline-block px-10 py-4 border-2 border-accent-1 text-accent-1 font-bold rounded-md hover:bg-accent-1/10 transition-all duration-300 transform hover:-translate-y-1 shadow-lg hover:shadow-accent-1/20"
-        >
-          Say Hello
-        </a>
+        <div className="flex items-center justify-center gap-4">
+          <a
+            href={`mailto:${personalInfo.email}`}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 px-6 py-3 border-2 border-accent-1 text-accent-1 font-bold rounded-md hover:bg-accent-1/10 transition-all duration-300 transform hover:-translate-y-1 shadow-lg hover:shadow-accent-1/20"
+          >
+            <FaEnvelope size={16} />
+            <span>Email</span>
+          </a>
+
+          <a
+            href="https://www.instagram.com/sujith_varma02/"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 px-6 py-3 border-2 border-accent-1 text-accent-1 font-bold rounded-md hover:bg-accent-1/10 transition-all duration-300 transform hover:-translate-y-1 shadow-lg hover:shadow-accent-1/20"
+          >
+            <FaInstagram size={16} />
+            <span>Instagram</span>
+          </a>
+
+          <a
+            href={personalInfo.linkedin}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 px-6 py-3 border-2 border-accent-1 text-accent-1 font-bold rounded-md hover:bg-accent-1/10 transition-all duration-300 transform hover:-translate-y-1 shadow-lg hover:shadow-accent-1/20"
+          >
+            <FaLinkedin size={16} />
+            <span>LinkedIn</span>
+          </a>
+        </div>
       </motion.div>
     </section>
   );
